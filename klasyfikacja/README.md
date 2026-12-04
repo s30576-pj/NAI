@@ -119,9 +119,8 @@ Wnioski:
 
 - **linear** (granica to prosta / płaszczyzna) działa dobrze na obu zbiorach. Większe C
   dało trochę lepszy wynik na danych testowych.
-- **poly** wypadło najsłabiej. Przy domyślnym `coef0=0` wielomian stopnia 2 traci znak
-  wartości (np. (-2)² = 2²), a po skalowaniu połowa wartości jest ujemna. Stopień 5 jest
-  lepszy, ale dalej słabszy od pozostałych jąder.
+- **poly** wypadło najsłabiej na obu zbiorach. Stopień 5 dał lepszy wynik niż 2, ale i tak
+  gorszy od pozostałych jąder.
 - **rbf** (domyślne jądro) daje dobre wyniki. Większe C pomogło przy pszenicy, a przy sercu
   lekko zaszkodziło - model za bardzo dopasował się do danych uczących.
 - **rbf z gamma=10** to przykład przeuczenia: na danych uczących ma 100% na obu zbiorach,
